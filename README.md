@@ -99,7 +99,4 @@ The dashboard includes:
 - Prioritize retention calls for customers with high churn probability.
 - Track churn rate, retention rate, customer tenure, and high-risk customer count monthly.
 
-## Resume Bullet
-
-Built a customer churn prediction and retention dashboard using Python, Pandas, Scikit-learn, and Power BI-style visualization to identify churn drivers, score high-risk customers, and recommend retention strategies.
 
