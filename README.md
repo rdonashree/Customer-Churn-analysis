@@ -1,4 +1,4 @@
-# Customer Churn Prediction and Retention Dashboard
+# Customer Churn Prediction Dashboard
 
 This project analyzes customer churn for a subscription-style business and creates a dashboard that helps identify high-risk customers, churn drivers, and retention opportunities.
 
